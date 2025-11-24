@@ -1,0 +1,27 @@
+meta {
+  name: Criar um Usuario
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/v1/usuario
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "samuel@gmail.com",
+    "senha": "0105",
+    "nome": "Samuel",
+    "cpf": "25617778902",
+    "telefone": "(48) 996285489",
+    "tipo": "2",
+    "dataNascimento": "27/02/1998"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
